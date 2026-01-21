@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.ecommerce.ui.home.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/detailsFragment"
+        android:name="com.example.ecommerce.ui.details.DetailsFragment"
+        android:label="Details">
+        <argument
+            android:name="productId"
+            app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.example.ecommerce.ui.cart.CartFragment"
+        android:label="Cart" />
+
+    <fragment
+        android:id="@+id/adminFragment"
+        android:name="com.example.ecommerce.ui.admin.AdminFragment"
+        android:label="Admin" />
+
+    <fragment
+        android:id="@+id/successFragment"
+        android:name="com.example.ecommerce.ui.cart.SuccessFragment"
+        android:label="Success" />
+
+</navigation>
